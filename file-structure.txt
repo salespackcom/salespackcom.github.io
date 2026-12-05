@@ -1,0 +1,10 @@
+sales-pack-site/
+├── file-structure.txt
+├── index.html
+├── images/
+│   ├── logo.png            (place your transparent PNG logo here)
+│   └── README.md           (notes on adding images and logo assets)
+├── css/
+│   └── styles.css
+└── js/
+    └── main.js
